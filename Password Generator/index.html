@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.google.com/share?selection.family=League+Spartan:wght@100..900">
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+        <div class="display-container">
+            <input readonly placeholder="Password" class="display" data-passwordDisplay>
+            <button class="copyBtn" data-copy>
+                <span class="copyMsg" data-copyMsg></span>
+                <img src="images.png" height="23" width="23">
+            </button>
+        </div>
+        <div class="input-container">
+            <div class="length-container">
+                <p class="password-length">Password Length</p>
+                <p class="number" data-lengthNumber>0</p>
+            </div>
+            <!--slider-->
+            <input type="range" min="1" max="20" class="slider" step="1" id="slider"> <!--1 step se aage badhegi value-->
+            <!--Checkboxes-->
+            <div class="check">
+                <input type="checkbox" id="uppercase">
+                <label for="uppercase">Includes Uppercase letter</label>
+                <br>
+            </div>
+            <div class="check">
+                <input type="checkbox" id="lowercase">
+                <label for="lowercase">Includes Lowercase letter</label>
+                <br>
+            </div>
+            <div class="check">
+                <input type="checkbox" id="numbers">
+                <label for="numbers">Includes Numbers</label>
+                <br>
+            </div>
+            <div class="check">
+                <input type="checkbox" id="symbols">
+                <label for="symbols">Includes Symbols</label>
+            </div>
+            <!--Password Strength Section-->
+            <div class="strength-container">
+                <p>Strength</p>
+                <div class="indicator" data-indicator></div>
+            </div>
+            <!--Generate Password Button-->
+            <button class="generate-button">Generate Password</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
+
+<!--data-passwordDisplay ye input tag ka ek custom attribute ho gya. Is attribute ka use krke hum querySelector vale method se isko fetch kr skte h. Kar tag,id aur class name se bhi skte h but this is new method-->
+<!--Jispe bhi JS lagi h un sabko custom attribute diya h-->
+<!--Password ki length by default 10 h i.e-slider ekdum mid m h-->
